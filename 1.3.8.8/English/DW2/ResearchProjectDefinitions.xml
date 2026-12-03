@@ -1080,14 +1080,12 @@
 				<Amount>0.1</Amount>
 				<AppliesTo>Empire</AppliesTo>
 				<FilterId>0</FilterId>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 			<Bonus>
 				<Type>BoardingDefense</Type>
 				<Amount>0.1</Amount>
 				<AppliesTo>Empire</AppliesTo>
 				<FilterId>0</FilterId>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -1129,7 +1127,6 @@
 				<Amount>0.1</Amount>
 				<AppliesTo>Empire</AppliesTo>
 				<FilterId>0</FilterId>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -3983,7 +3980,6 @@
 				<Amount>0.25</Amount>
 				<AppliesTo>Empire</AppliesTo>
 				<FilterId>0</FilterId>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -4033,7 +4029,6 @@
 				<Amount>0.1</Amount>
 				<AppliesTo>Empire</AppliesTo>
 				<FilterId>0</FilterId>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -5403,7 +5398,6 @@
 				<Amount>0.1</Amount>
 				<AppliesTo>Empire</AppliesTo>
 				<FilterId>0</FilterId>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -7754,7 +7748,6 @@
 				<Amount>0.25</Amount>
 				<AppliesTo>Empire</AppliesTo>
 				<FilterId>0</FilterId>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -7812,7 +7805,6 @@
 				<Amount>0.25</Amount>
 				<AppliesTo>Empire</AppliesTo>
 				<FilterId>0</FilterId>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -7870,7 +7862,6 @@
 				<Amount>0.1</Amount>
 				<AppliesTo>Empire</AppliesTo>
 				<FilterId>0</FilterId>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -11105,7 +11096,6 @@
 				<Amount>0.25</Amount>
 				<AppliesTo>Empire</AppliesTo>
 				<FilterId>0</FilterId>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -11163,7 +11153,6 @@
 				<Amount>0.1</Amount>
 				<AppliesTo>Empire</AppliesTo>
 				<FilterId>0</FilterId>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -11221,7 +11210,6 @@
 				<Amount>0.1</Amount>
 				<AppliesTo>Empire</AppliesTo>
 				<FilterId>0</FilterId>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -21770,6 +21758,12 @@
 			</ResearchPath>
 			<ResearchPath>
 				<ResearchProjectId>839</ResearchProjectId> <!-- Large Hive Fighters -->
+				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
+				<Priority>0</Priority>
+				<RaceId>11</RaceId> <!-- Gizurean -->
+			</ResearchPath>
+			<ResearchPath>
+				<ResearchProjectId>842</ResearchProjectId> <!-- Improved Orbital Defense -->
 				<PathAppearanceLikelihood>1</PathAppearanceLikelihood>
 				<Priority>0</Priority>
 				<RaceId>11</RaceId> <!-- Gizurean -->
@@ -35356,7 +35350,6 @@
 						<Amount>0.05</Amount>
 						<AppliesTo>Item</AppliesTo>
 						<FilterId>0</FilterId>
-						<DiscoveryLevel>0</DiscoveryLevel>
 					</Bonus>
 				</Bonuses>
 			</ShipHullValues>
@@ -35384,7 +35377,6 @@
 						<Amount>0.05</Amount>
 						<AppliesTo>Item</AppliesTo>
 						<FilterId>0</FilterId>
-						<DiscoveryLevel>0</DiscoveryLevel>
 					</Bonus>
 				</Bonuses>
 			</ShipHullValues>
@@ -35412,7 +35404,6 @@
 						<Amount>0.05</Amount>
 						<AppliesTo>Item</AppliesTo>
 						<FilterId>0</FilterId>
-						<DiscoveryLevel>0</DiscoveryLevel>
 					</Bonus>
 				</Bonuses>
 			</ShipHullValues>
@@ -35503,7 +35494,6 @@
 						<Amount>0.05</Amount>
 						<AppliesTo>Item</AppliesTo>
 						<FilterId>0</FilterId>
-						<DiscoveryLevel>0</DiscoveryLevel>
 					</Bonus>
 				</Bonuses>
 			</ShipHullValues>
@@ -35531,7 +35521,6 @@
 						<Amount>0.05</Amount>
 						<AppliesTo>Item</AppliesTo>
 						<FilterId>0</FilterId>
-						<DiscoveryLevel>0</DiscoveryLevel>
 					</Bonus>
 				</Bonuses>
 			</ShipHullValues>
@@ -35559,7 +35548,6 @@
 						<Amount>0.05</Amount>
 						<AppliesTo>Item</AppliesTo>
 						<FilterId>0</FilterId>
-						<DiscoveryLevel>0</DiscoveryLevel>
 					</Bonus>
 				</Bonuses>
 			</ShipHullValues>
@@ -35650,7 +35638,6 @@
 						<Amount>0.05</Amount>
 						<AppliesTo>Item</AppliesTo>
 						<FilterId>0</FilterId>
-						<DiscoveryLevel>0</DiscoveryLevel>
 					</Bonus>
 				</Bonuses>
 			</ShipHullValues>
@@ -35678,7 +35665,6 @@
 						<Amount>0.05</Amount>
 						<AppliesTo>Item</AppliesTo>
 						<FilterId>0</FilterId>
-						<DiscoveryLevel>0</DiscoveryLevel>
 					</Bonus>
 				</Bonuses>
 			</ShipHullValues>
@@ -35706,7 +35692,6 @@
 						<Amount>0.05</Amount>
 						<AppliesTo>Item</AppliesTo>
 						<FilterId>0</FilterId>
-						<DiscoveryLevel>0</DiscoveryLevel>
 					</Bonus>
 				</Bonuses>
 			</ShipHullValues>
@@ -35797,7 +35782,6 @@
 						<Amount>0.05</Amount>
 						<AppliesTo>Item</AppliesTo>
 						<FilterId>0</FilterId>
-						<DiscoveryLevel>0</DiscoveryLevel>
 					</Bonus>
 				</Bonuses>
 			</ShipHullValues>
@@ -35825,7 +35809,6 @@
 						<Amount>0.05</Amount>
 						<AppliesTo>Item</AppliesTo>
 						<FilterId>0</FilterId>
-						<DiscoveryLevel>0</DiscoveryLevel>
 					</Bonus>
 				</Bonuses>
 			</ShipHullValues>
@@ -35853,7 +35836,6 @@
 						<Amount>0.05</Amount>
 						<AppliesTo>Item</AppliesTo>
 						<FilterId>0</FilterId>
-						<DiscoveryLevel>0</DiscoveryLevel>
 					</Bonus>
 				</Bonuses>
 			</ShipHullValues>
@@ -35944,7 +35926,6 @@
 						<Amount>0.05</Amount>
 						<AppliesTo>Item</AppliesTo>
 						<FilterId>0</FilterId>
-						<DiscoveryLevel>0</DiscoveryLevel>
 					</Bonus>
 				</Bonuses>
 			</ShipHullValues>
@@ -35972,7 +35953,6 @@
 						<Amount>0.05</Amount>
 						<AppliesTo>Item</AppliesTo>
 						<FilterId>0</FilterId>
-						<DiscoveryLevel>0</DiscoveryLevel>
 					</Bonus>
 				</Bonuses>
 			</ShipHullValues>
@@ -36000,7 +35980,6 @@
 						<Amount>0.05</Amount>
 						<AppliesTo>Item</AppliesTo>
 						<FilterId>0</FilterId>
-						<DiscoveryLevel>0</DiscoveryLevel>
 					</Bonus>
 				</Bonuses>
 			</ShipHullValues>
@@ -36091,7 +36070,6 @@
 						<Amount>0.05</Amount>
 						<AppliesTo>Item</AppliesTo>
 						<FilterId>0</FilterId>
-						<DiscoveryLevel>0</DiscoveryLevel>
 					</Bonus>
 				</Bonuses>
 			</ShipHullValues>
@@ -36119,7 +36097,6 @@
 						<Amount>0.05</Amount>
 						<AppliesTo>Item</AppliesTo>
 						<FilterId>0</FilterId>
-						<DiscoveryLevel>0</DiscoveryLevel>
 					</Bonus>
 				</Bonuses>
 			</ShipHullValues>
@@ -36147,7 +36124,6 @@
 						<Amount>0.05</Amount>
 						<AppliesTo>Item</AppliesTo>
 						<FilterId>0</FilterId>
-						<DiscoveryLevel>0</DiscoveryLevel>
 					</Bonus>
 				</Bonuses>
 			</ShipHullValues>
@@ -43280,7 +43256,6 @@
 				<Amount>0.01</Amount>
 				<AppliesTo>Empire</AppliesTo>
 				<FilterId>0</FilterId>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -43338,7 +43313,6 @@
 				<Amount>0.01</Amount>
 				<AppliesTo>Empire</AppliesTo>
 				<FilterId>0</FilterId>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -43370,7 +43344,6 @@
 				<Amount>0.01</Amount>
 				<AppliesTo>Empire</AppliesTo>
 				<FilterId>0</FilterId>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -43402,7 +43375,6 @@
 				<Amount>0.01</Amount>
 				<AppliesTo>Empire</AppliesTo>
 				<FilterId>0</FilterId>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -43434,7 +43406,6 @@
 				<Amount>0.01</Amount>
 				<AppliesTo>Empire</AppliesTo>
 				<FilterId>0</FilterId>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -43466,7 +43437,6 @@
 				<Amount>0.01</Amount>
 				<AppliesTo>Empire</AppliesTo>
 				<FilterId>0</FilterId>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -43498,7 +43468,6 @@
 				<Amount>0.01</Amount>
 				<AppliesTo>Empire</AppliesTo>
 				<FilterId>0</FilterId>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -43530,7 +43499,6 @@
 				<Amount>0.01</Amount>
 				<AppliesTo>Empire</AppliesTo>
 				<FilterId>0</FilterId>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -43562,7 +43530,6 @@
 				<Amount>0.01</Amount>
 				<AppliesTo>Empire</AppliesTo>
 				<FilterId>0</FilterId>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -43594,7 +43561,6 @@
 				<Amount>0.01</Amount>
 				<AppliesTo>Empire</AppliesTo>
 				<FilterId>0</FilterId>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -43626,7 +43592,6 @@
 				<Amount>0.01</Amount>
 				<AppliesTo>Empire</AppliesTo>
 				<FilterId>0</FilterId>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -43658,7 +43623,6 @@
 				<Amount>0.01</Amount>
 				<AppliesTo>Empire</AppliesTo>
 				<FilterId>0</FilterId>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -43690,7 +43654,6 @@
 				<Amount>0.01</Amount>
 				<AppliesTo>Empire</AppliesTo>
 				<FilterId>0</FilterId>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -43722,7 +43685,6 @@
 				<Amount>0.01</Amount>
 				<AppliesTo>Empire</AppliesTo>
 				<FilterId>0</FilterId>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -43754,7 +43716,6 @@
 				<Amount>0.01</Amount>
 				<AppliesTo>Empire</AppliesTo>
 				<FilterId>0</FilterId>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -43786,7 +43747,6 @@
 				<Amount>0.01</Amount>
 				<AppliesTo>Empire</AppliesTo>
 				<FilterId>0</FilterId>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -43818,7 +43778,6 @@
 				<Amount>0.01</Amount>
 				<AppliesTo>Empire</AppliesTo>
 				<FilterId>0</FilterId>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -43850,7 +43809,6 @@
 				<Amount>0.01</Amount>
 				<AppliesTo>Empire</AppliesTo>
 				<FilterId>0</FilterId>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -43882,7 +43840,6 @@
 				<Amount>0.01</Amount>
 				<AppliesTo>Empire</AppliesTo>
 				<FilterId>0</FilterId>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -43914,7 +43871,6 @@
 				<Amount>0.01</Amount>
 				<AppliesTo>Empire</AppliesTo>
 				<FilterId>0</FilterId>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -43946,7 +43902,6 @@
 				<Amount>0.01</Amount>
 				<AppliesTo>Empire</AppliesTo>
 				<FilterId>0</FilterId>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -43978,7 +43933,6 @@
 				<Amount>0.01</Amount>
 				<AppliesTo>Empire</AppliesTo>
 				<FilterId>0</FilterId>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -44010,7 +43964,6 @@
 				<Amount>0.01</Amount>
 				<AppliesTo>Empire</AppliesTo>
 				<FilterId>0</FilterId>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -46187,7 +46140,6 @@
 				<Type>TroopMaintenance</Type>
 				<Amount>0.1</Amount>
 				<AppliesTo>Empire</AppliesTo>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -46259,13 +46211,11 @@
 				<Type>BoardingAssault</Type>
 				<Amount>0.25</Amount>
 				<AppliesTo>Empire</AppliesTo>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 			<Bonus>
 				<Type>BoardingDefense</Type>
 				<Amount>0.25</Amount>
 				<AppliesTo>Empire</AppliesTo>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -46327,13 +46277,11 @@
 				<Type>TroopGroundAttack</Type>
 				<Amount>0.25</Amount>
 				<AppliesTo>Empire</AppliesTo>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 			<Bonus>
 				<Type>TroopGroundDefense</Type>
 				<Amount>0.25</Amount>
 				<AppliesTo>Empire</AppliesTo>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -46400,13 +46348,11 @@
 				<Type>TroopExperienceGain</Type>
 				<Amount>0.5</Amount>
 				<AppliesTo>Empire</AppliesTo>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 			<Bonus>
 				<Type>TroopRecoveryRate</Type>
 				<Amount>0.25</Amount>
 				<AppliesTo>Empire</AppliesTo>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -46456,7 +46402,6 @@
 				<Type>ColonyDefense</Type>
 				<Amount>0.25</Amount>
 				<AppliesTo>Empire</AppliesTo>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -46513,13 +46458,11 @@
 				<Type>BoardingAssault</Type>
 				<Amount>0.3</Amount>
 				<AppliesTo>Empire</AppliesTo>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 			<Bonus>
 				<Type>BoardingDefense</Type>
 				<Amount>0.3</Amount>
 				<AppliesTo>Empire</AppliesTo>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>0</RepeatableTechLimit>
@@ -49578,13 +49521,11 @@
 				<Type>TroopGroundAttack</Type>
 				<Amount>0.05</Amount>
 				<AppliesTo>Empire</AppliesTo>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 			<Bonus>
 				<Type>TroopGroundDefense</Type>
 				<Amount>0.05</Amount>
 				<AppliesTo>Empire</AppliesTo>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>1000</RepeatableTechLimit>
@@ -49641,13 +49582,11 @@
 				<Type>TroopExperienceGain</Type>
 				<Amount>0.05</Amount>
 				<AppliesTo>Empire</AppliesTo>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 			<Bonus>
 				<Type>TroopRecoveryRate</Type>
 				<Amount>0.05</Amount>
 				<AppliesTo>Empire</AppliesTo>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>1000</RepeatableTechLimit>
@@ -49682,13 +49621,11 @@
 				<Type>ColonyDefense</Type>
 				<Amount>0.05</Amount>
 				<AppliesTo>Empire</AppliesTo>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 			<Bonus>
 				<Type>TroopMaintenance</Type>
 				<Amount>-0.05</Amount>
 				<AppliesTo>Empire</AppliesTo>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>1000</RepeatableTechLimit>
@@ -49745,13 +49682,11 @@
 				<Type>BoardingAssault</Type>
 				<Amount>0.05</Amount>
 				<AppliesTo>Empire</AppliesTo>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 			<Bonus>
 				<Type>BoardingDefense</Type>
 				<Amount>0.05</Amount>
 				<AppliesTo>Empire</AppliesTo>
-				<DiscoveryLevel>0</DiscoveryLevel>
 			</Bonus>
 		</EmpireBonuses>
 		<RepeatableTechLimit>1000</RepeatableTechLimit>

@@ -19129,6 +19129,10 @@ Also among the ruins we discovered an ancient poem called "The Epic of the Betra
 				<Value1>5</Value1> <!-- Tech Level of new Pirate Faction -->
 				<GeneratedItemName>Automated Defenses</GeneratedItemName>
 			</GameEventAction>
+			<GameEventAction>
+				<Type>DisableEvent</Type>
+				<GeneratedItemName>Encounter Genetic Warfare Lab (Non Zenox)</GeneratedItemName>
+			</GameEventAction>
 		</TriggerActions>
 	</GameEvent>
 	<GameEvent>
@@ -19170,6 +19174,10 @@ Also among the ruins we discovered an ancient poem called "The Epic of the Betra
 				<Id2>-1</Id2> <!-- Race Id of new Pirate Faction -->
 				<Value1>5</Value1> <!-- Tech Level of new Pirate Faction -->
 				<GeneratedItemName>Automated Defenses</GeneratedItemName>
+			</GameEventAction>
+			<GameEventAction>
+				<Type>DisableEvent</Type>
+				<GeneratedItemName>Encounter Genetic Warfare Lab (Zenox)</GeneratedItemName>
 			</GameEventAction>
 		</TriggerActions>
 	</GameEvent>

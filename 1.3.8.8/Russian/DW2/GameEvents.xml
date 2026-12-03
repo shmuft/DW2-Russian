@@ -17903,6 +17903,10 @@
 				<Value1>5</Value1> 
 				<GeneratedItemName>Automated Defenses</GeneratedItemName>
 			</GameEventAction>
+			<GameEventAction>
+				<Type>DisableEvent</Type>
+				<GeneratedItemName>Encounter Genetic Warfare Lab (Non Zenox)</GeneratedItemName>
+			</GameEventAction>
 		</TriggerActions>
 	</GameEvent>
 	<GameEvent>
@@ -17944,6 +17948,10 @@
 				<Id2>-1</Id2> 
 				<Value1>5</Value1> 
 				<GeneratedItemName>Automated Defenses</GeneratedItemName>
+			</GameEventAction>
+			<GameEventAction>
+				<Type>DisableEvent</Type>
+				<GeneratedItemName>Encounter Genetic Warfare Lab (Zenox)</GeneratedItemName>
 			</GameEventAction>
 		</TriggerActions>
 	</GameEvent>
