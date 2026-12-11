@@ -382,7 +382,7 @@ def unload_all_models(api_base: str = None, model_names: list[str] = None) -> bo
     names = list(model_names or [])
     names.extend([
         os.environ.get("EMBEDDING_MODEL", "text-embedding-qwen3-embedding-8b"),
-        os.environ.get("LLM_MODEL", "qwen/qwen3.6-35b-a3b"),
+        os.environ.get("LLM_MODEL", "qwen/qwen4-35b-a3b"),
     ])
     unique_names = list(dict.fromkeys(name for name in names if name))
     results = [unload_model(name, api_base=api_base) for name in unique_names]
